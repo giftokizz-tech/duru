@@ -52,4 +52,5 @@ function newCard() {
     cards.push(newCard)
     renderGame()  
 }
+console.log();
 
